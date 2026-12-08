@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudora | Organise Your Digital Life</title>
+<meta name="description" content="Cloudora shows how to tidy online files and photos, name documents, share links safely and protect accounts.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<!-- Paste your Google tag / AdSense script here -->
+<style>
+:root{--green:#0f5c4a;--mint:#d8f5e7;--peach:#ffb38a;--bg:#f5fbf8;--ink:#12312a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:1.08rem}
+.w{max-width:1080px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:20px;padding-bottom:20px}
+.logo{font-size:1.5rem;font-weight:900;color:var(--green)}
+nav a{color:var(--ink);font-weight:700;text-decoration:none;margin-left:18px}
+.hero{background:var(--green);color:#fff;border-radius:36px;padding:56px 7%;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+h1{font-size:clamp(2.3rem,5.5vw,4rem);font-weight:900;line-height:1.1;margin-bottom:16px}
+.hero svg{width:100%}
+section{padding:56px 0}
+h2{font-size:clamp(1.7rem,3.5vw,2.5rem);font-weight:900;line-height:1.2;margin-bottom:18px}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tile{background:#fff;border:2px solid var(--mint);border-radius:22px;padding:24px}
+.tree{font-family:Consolas,monospace;background:var(--ink);color:var(--mint);border-radius:22px;padding:24px;white-space:pre;overflow-x:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.check{background:var(--mint);border-radius:30px;padding:34px}
+.check label{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:14px 18px;margin-top:10px;cursor:pointer}
+.check input{width:22px;height:22px;accent-color:var(--green);flex:none}
+progress{width:100%;height:18px;accent-color:var(--green);margin-top:12px}
+.disc{background:var(--peach);border-radius:24px;padding:30px}
+.ad{text-align:center;margin:22px auto;padding:0 16px}
+footer{background:var(--ink);color:#fff;text-align:center;padding:36px 20px;margin-top:40px}
+footer a{color:var(--peach);margin:0 10px}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}nav a{margin:0 14px 0 0}}
+</style>
+</head>
+<body>
+
+<nav class="w">
+  <div class="logo">☁ Cloudora</div>
+  <div><a href="#folders">Folders</a><a href="#habits">Habits</a><a href="#checklist">Checklist</a></div>
+</nav>
+
+<header class="w">
+<div class="hero">
+  <div>
+    <h1>A tidy cloud saves you from digital clutter.</h1>
+    <p>Thousands of photos, five copies of one file, forgotten shared links. Cloudora gives you simple habits to sort them out.</p>
+  </div>
+  <svg viewBox="0 0 300 220" aria-hidden="true">
+    <path d="M70 110a45 45 0 010-90 65 65 0 01120 5 43 43 0 0115 85z" fill="#d8f5e7"/>
+    <g fill="#ffb38a"><path d="M30 140h30l8 10h32v55H30z"/><path d="M200 140h30l8 10h32v55h-70z"/></g>
+    <path fill="#fff" d="M115 140h30l8 10h32v55h-70z"/>
+    <path d="M65 138l40-35M150 138v-30M235 138l-40-35" stroke="#ffb38a" stroke-width="4" stroke-dasharray="6 6"/>
+  </svg>
+</div>
+</header>
+
+<div class="ad"><!-- Ad slot 1: paste ad code here --></div>
+
+<section id="folders">
+<div class="w two">
+  <div>
+    <h2>Start with a simple folder plan</h2>
+    <p>A few broad folders are easier to keep up than dozens of tiny ones. Use an Inbox for unsorted items and clear it once a week.</p>
+    <p style="margin-top:14px">For file names, put the date first as year-month-day. Files then line up in time order, for example <b>2026-03-14-rent-receipt.pdf</b>.</p>
+  </div>
+  <div class="tree">My Drive
+├── 00 Inbox
+├── 01 Personal
+│   ├── ID and certificates
+│   └── Health records
+├── 02 Work or study
+├── 03 Money
+│   └── 2026
+├── 04 Photos
+│   └── 2026-03 Family trip
+└── 99 Archive</div>
+</div>
+</section>
+
+<div class="ad"><!-- Ad slot 2: paste ad code here --></div>
+
+<section id="habits">
+<div class="w">
+  <h2>Habits that keep it clean and safe</h2>
+  <div class="board">
+    <div class="tile"><h3>Photos</h3><p>Delete blurry shots and repeats soon after an event. Group the rest into albums by month or occasion.</p></div>
+    <div class="tile"><h3>Shared links</h3><p>Share with named people where you can. Remove access when the work is done.</p></div>
+    <div class="tile"><h3>Passwords</h3><p>Use a different one for every account. A trusted password manager can remember them.</p></div>
+    <div class="tile"><h3>Storage space</h3><p>Sort files by size to find large videos and old downloads. Empty the bin only after checking it.</p></div>
+    <div class="tile"><h3>Old devices</h3><p>Sign out and remove devices you no longer use from your account's device list.</p></div>
+    <div class="tile"><h3>Second copy</h3><p>Keep important documents on a separate drive too, in case you lose account access.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="checklist">
+<div class="w check">
+  <h2>Your 15-minute clean-up</h2>
+  <p id="count" aria-live="polite">0 of 5 done</p>
+  <progress id="bar" max="5" value="0"></progress>
+  <label><input type="checkbox">Move loose files into the Inbox folder</label>
+  <label><input type="checkbox">Delete ten photos or files you do not need</label>
+  <label><input type="checkbox">Review who can see your shared links</label>
+  <label><input type="checkbox">Turn on two-step verification</label>
+  <label><input type="checkbox">Check your recovery email and phone number</label>
+</div>
+</section>
+
+<div class="ad"><!-- Ad slot 3: paste ad code here --></div>
+
+<section>
+<div class="w disc">
+  <h2>Disclaimer</h2>
+  <p>Cloudora offers general educational tips only, not professional IT or security advice. It does not provide storage or access your files, and the checklist is not saved. Menus and features differ between services, so follow your provider's official help. Back up important files before deleting anything. This page may show third-party ads, including ads from Google, which may use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+</section>
+
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></p>
+  <p>© 2026 Cloudora. All rights reserved.</p>
+</footer>
+
+<script>
+var boxes=document.querySelectorAll('.check input');
+boxes.forEach(function(b){b.onchange=function(){
+  var n=document.querySelectorAll('.check input:checked').length;
+  document.getElementById('bar').value=n;
+  document.getElementById('count').textContent=n+' of '+boxes.length+' done';
+}});
+</script>
+</body>
+</html>
